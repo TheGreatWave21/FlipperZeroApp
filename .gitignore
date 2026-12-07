@@ -1,0 +1,9 @@
+.ufbt/
+.clang-format
+dist/
+build/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+venv/
