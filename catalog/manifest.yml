@@ -1,0 +1,10 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/TheGreatWave21/FlipperZeroApp.git
+    commit_sha: 1bf230d2de1172e8164fb9c9d418f583044fcab8
+short_description: A minimal starter app with a menu and a hello screen
+description: "@README.md"
+changelog: "@./docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
